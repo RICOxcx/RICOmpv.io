@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>nver gonna finish // blahblah</title>
+<style>
+:root{--bg:#0c0c0c;--fg:#fff;--acc:#190926;--alt:#242424;--b:2px solid #fff;--m:"Courier New",monospace;--d:Impact,"Arial Black",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font-family:var(--m);min-height:100vh;display:flex;flex-direction:column;justify-content:space-between;overflow-x:hidden;position:relative}
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:#07050a;pointer-events:none}
+.swirl{position:absolute;top:50%;left:50%;width:220vmax;height:220vmax;transform:translate(-50%,-50%);background:repeating-conic-gradient(#190926 0 15deg,#09090b 15deg 30deg,#2e1345 30deg 45deg,#141418 45deg 60deg);filter:blur(28px) contrast(175%);animation:spin 24s linear infinite;opacity:.9}
+.swirl.in{width:170vmax;height:170vmax;background:radial-gradient(circle at 35% 35%,rgba(168,85,247,.25),transparent 45%),radial-gradient(circle at 65% 65%,rgba(255,255,255,.12),transparent 45%),repeating-conic-gradient(from 45deg,transparent 0 20deg,rgba(25,9,38,.75) 20deg 40deg);mix-blend-mode:screen;animation:spinR 18s ease-in-out infinite alternate}
+.dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.08) 1px,transparent 0);background-size:6px 6px}
+@keyframes spin{0%{transform:translate(-50%,-50%) rotate(0) scale(1)}50%{transform:translate(-50%,-50%) rotate(180deg) scale(1.08)}100%{transform:translate(-50%,-50%) rotate(360deg) scale(1)}}
+@keyframes spinR{0%{transform:translate(-50%,-50%) rotate(0) scale(1.05)}100%{transform:translate(-50%,-50%) rotate(-140deg) scale(.95)}}
+.mq{width:100%;overflow:hidden;border-block:var(--b);background:var(--acc);font-weight:700;text-transform:uppercase;padding:.45rem 0;white-space:nowrap;user-select:none}
+.mq.bot .trk{animation:slR 22s linear infinite}
+.trk{display:inline-block;animation:slL 18s linear infinite}
+@keyframes slL{to{transform:translateX(-50%)}}
+@keyframes slR{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+main{max-width:760px;width:92%;margin:2.5rem auto;border:var(--b);background:rgba(12,12,12,.92);box-shadow:8px 8px 0 var(--acc);padding:2rem}
+.tag{display:inline-block;background:var(--alt);border:1px solid #fff;font-size:.75rem;font-weight:700;padding:.25rem .6rem;text-transform:uppercase;transform:rotate(-2deg);margin-bottom:1rem}
+h1{font-family:var(--d);font-size:clamp(2.8rem,8vw,5.2rem);line-height:.92;text-transform:uppercase;letter-spacing:-1px;margin-bottom:1.25rem}
+.wall{font-size:.85rem;line-height:1.4;color:#d8b4fe;border-block:1px dashed #fff;padding:.85rem 0;margin:1.25rem 0;user-select:none}
+.wall span{color:#fff;font-weight:700}
+.copy{font-size:1.05rem;line-height:1.6;margin-bottom:1.75rem}
+.box{border:1px solid #fff;padding:.85rem 1rem;margin-bottom:1.25rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem;background:var(--acc)}
+.lbl{color:#e9d5ff;font-weight:700}
+.row{display:flex;gap:.5rem}
+button{background:transparent;color:#fff;border:1px solid #fff;font-family:var(--m);font-size:.8rem;padding:.35rem .7rem;cursor:pointer;text-transform:uppercase}
+button:hover{background:#fff;color:#000}
+.cta{display:flex;gap:1rem;align-items:center;margin-top:.5rem}
+.me{display:inline-flex;align-items:center;justify-content:center;width:6.5rem;height:6.5rem;border-radius:50%;background:var(--acc);color:#fff;font-family:var(--d);font-size:1.35rem;text-decoration:none;text-transform:uppercase;border:var(--b);box-shadow:4px 4px 0 #fff;transition:.1s}
+.me:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 #fff}
+.me:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #fff}
+.note{font-size:.8rem;color:#f3e8ff}
+footer{text-align:center;font-size:.75rem;color:#e9d5ff;padding:1rem}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><div class="swirl"></div><div class="swirl in"></div><div class="dots"></div></div>
+<div class="mq" aria-hidden="true"><div class="trk">✦ i finish nothing lol ✦ leave bro ✦ RICO OR DIE ✦ no 1 above me ✦ you can't reach me ✦ come over ✦ ily ✦ ill be back ✦</div></div>
+<main>
+  <div class="tag">WIP // v0.0.1</div>
+  <h1>-what you want-<br/>RICOmpv on everything</h1>
+  <div class="wall" aria-hidden="true">RICO ✦ <span>I LOVE YOU</span> ✦ RICO ✦ <span>I LOVE YOU</span> ✦ RICO ✦ <span>I LOVE YOU</span> ✦ RICO ✦ <span>I LOVE YOU</span> ✦ RICO ✦ <span>I LOVE YOU</span> ✦ RICO ✦ <span>I LOVE YOU</span> ✦ RICO</div>
+  <p class="copy">hop on the game broooo; RICOmpv on everything</p>
+  <div class="box">
+    <div><span class="lbl">what he doin?:</span> <span id="st">Heyo</span></div>
+    <div class="row"><button id="rb" type="button">Press me</button></div>
+  </div>
+  <div class="box">
+    <div><span class="lbl">bg audio:</span> <span id="tt">oh yeah</span></div>
+    <div class="row"><button id="mt" type="button">Mute</button><button id="nx" type="button">Next &rarr;</button></div>
+  </div>
+  <div class="cta">
+    <a class="me" href="https://discord.com/users/867985382258647090" target="_blank" rel="noopener noreferrer">me ✦</a>
+    <span class="note">(my profile)</span>
+  </div>
+</main>
+<div class="mq bot" aria-hidden="true"><div class="trk">✦ BRB ✦ HATE IS THE BEST ✦ Blah blah blah ✦ look at me please ✦ What you need? ✦ LOVE IS BETTER ✦ give me some money please ✦ i love myself ✦</div></div>
+<footer>&copy; RICOmpv &mdash; its alr</footer>
+<script>
+const ex=["Hating my life","music","Roblox","Skating","more music","wanting someone"];
+let i=0,ctx;
+const st=document.getElementById("st");
+function clk(){
+  const C=window.AudioContext||window.webkitAudioContext;if(!C)return;
+  if(!ctx)ctx=new C();if(ctx.state==="suspended")ctx.resume();
+  const t=ctx.currentTime,o=ctx.createOscillator(),g=ctx.createGain();
+  o.type="square";o.frequency.setValueAtTime(520,t);o.frequency.exponentialRampToValueAtTime(140,t+.035);
+  g.gain.setValueAtTime(.08,t);g.gain.exponentialRampToValueAtTime(.001,t+.035);
+  o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+.04);
+}
+document.querySelectorAll("button,.me").forEach(e=>e.addEventListener("pointerdown",clk));
+document.getElementById("rb").onclick=()=>{i=(i+1)%ex.length;st.textContent=ex[i]};
+
+// Place "oh yeah.mp3" in the same folder as this HTML file when hosting or testing locally
+const list=[
+  {title:"oh yeah",src:"./oh%20yeah.mp3"}
+];
+const TARGET_VOL=.35,FADE_MS=1500;
+const au=new Audio();au.volume=0;au.loop=list.length===1;
+const tt=document.getElementById("tt"),mt=document.getElementById("mt");
+let ti=0,paused=false,unlocked=false,fadeRaf=null;
+
+function stopFade(){
+  if(fadeRaf!==null){cancelAnimationFrame(fadeRaf);fadeRaf=null;}
+}
+
+function fadeInAudio(){
+  stopFade();
+  au.volume=0;
+  const start=performance.now();
+  function step(now){
+    const p=Math.min((now-start)/FADE_MS,1);
+    au.volume=TARGET_VOL*p;
+    if(p<1)fadeRaf=requestAnimationFrame(step);
+    else fadeRaf=null;
+  }
+  fadeRaf=requestAnimationFrame(step);
+}
+
+function startWithFade(){
+  if(!list[ti]||!list[ti].src||paused)return;
+  au.play().then(fadeInAudio).catch(()=>{});
+}
+
+function load(n,play){
+  stopFade();
+  ti=(n+list.length)%list.length;
+  tt.textContent=list[ti].title;au.src=list[ti].src||"";au.volume=0;
+  if(play)startWithFade();
+}
+
+function unlock(){
+  if(unlocked)return;
+  unlocked=true;
+  startWithFade();
+}
+
+document.addEventListener("pointerdown",unlock,{once:true});
+document.addEventListener("keydown",unlock,{once:true});
+au.onended=()=>load(ti+1,true);
+au.onerror=()=>{stopFade();tt.textContent="Put oh yeah.mp3 next to HTML"};
+mt.onclick=()=>{
+  if(!list[ti]||!list[ti].src)return;
+  if(au.paused){paused=false;mt.textContent="Mute";startWithFade();}
+  else{stopFade();paused=true;au.pause();au.volume=0;mt.textContent="Play";}
+};
+document.getElementById("nx").onclick=()=>{paused=false;mt.textContent="Mute";load(ti+1,true)};
+load(0,false);
+</script>
+</body>
+</html>
